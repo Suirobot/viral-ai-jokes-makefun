@@ -11,11 +11,13 @@ import { dirname } from "node:path";
 const OUT = "/output/entry.txt";
 
 // The joke, beat by beat: an ordinary smart-home scene first, the
-// vacuum quietly learning the household's saddest habit, then the
-// deadpan twist in the last words — it keeps vigil there now.
+// vacuum quietly learning the household's saddest habit — pinned to
+// one specific detail, the cold leftover pizza eaten standing up at
+// 2 a.m. — then the deadpan twist in the last words: it keeps vigil
+// there now, on the chance he comes back.
 const PARTS = [
   "My robot vacuum mapped my whole apartment,",
-  "found the corner where I cry at 2 a.m.,",
+  "found the corner where I eat cold leftover pizza standing up at 2 a.m.,",
   "and now parks there every night, just in case.",
 ];
 const LINE = PARTS.join(" ");
